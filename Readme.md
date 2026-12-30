@@ -11,7 +11,7 @@ The example shows how to connect a map to the [Bing Maps](https://www.bing.com/m
 
 ![Map](./image/map.png)
 
-Note that if you run this sample as is, you will get a warning message saying that the specified Bing Maps key is invalid. To learn more about Bing Map keys, please refer to the [How to: Get a Bing Maps Key](http://help.devexpress.com/#WPF/CustomDocument10974) tutorial.
+Note that if you run this sample as is, you will get a warning message saying that the specified Bing Maps key is invalid. Bing Maps for Enterprise is deprecated. For migration guidance, refer to the following topic: [Migrate from Bing to Azure](https://docs.devexpress.com/WPF/405436/controls-and-libraries/map-control/migrate-from-bing-to-azure) tutorial.
 
 ## Files to Review
 
